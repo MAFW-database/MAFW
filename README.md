@@ -171,8 +171,9 @@ The source code of our proposed T-ESFL model can be downloaded in [https://githu
 Please contact us for any questions about MAFW.
 <table id="tfhover" class="tftable" border="1">
 <tr><td width="20%">Yuanyuan Liu</td><td width="65%">Professor, China University of Geosciences</td><td width="15%"><a href="mailto:liuyy@cug.edu.cn">liuyy@cug.edu.cn</a></td></tr>
+<tr><td>Ruijie Gong</td><td>Master, China University of Geosciences</td><td><a href="mailto:liukejun@cug.edu.cn">1202621655@cug.edu.cn</a></td></tr>
 <!-- <tr><td>Shuyang Liu</td><td>Master, China University of Geosciences</td><td><a href="mailto:20171003670@cug.edu.cn">20171003670@cug.edu.cn</a></td></tr> -->
-<tr><td>Ying Qian</td><td>Master, China University of Geosciences</td><td><a href="mailto:1202411179@cug.edu.cn">1202411179@cug.edu.cn</a></td></tr>
+<!-- <tr><td>Ying Qian</td><td>Master, China University of Geosciences</td><td><a href="mailto:1202411179@cug.edu.cn">1202411179@cug.edu.cn</a></td></tr> -->
 </table>
 
 For more information, welcome to visit our team's homepage: [https://cvlab-liuyuanyuan.github.io/](https://cvlab-liuyuanyuan.github.io/)
