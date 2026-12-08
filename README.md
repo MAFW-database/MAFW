@@ -58,7 +58,7 @@ This database is publicly available and free for **professors and research scien
 Permission to use (but not reproduce or distribute) the MAFW database is granted only if the following steps are properly followed:
 1.  Download the [MAFW-academics -final.pdf](/academics/mafw-academics-final.pdf) document, which serves as the End-User License Agreement (EULA).
 2.  Carefully review the terms and conditions to confirm acceptance.  The required information at the end of the document must be completed and signed—**for student applicants, this signature must be from a professor at their affiliated university** to validate the request.
-3.  Send the fully completed and signed document to: 1202411179@cug.edu.cn.
+3.  Send the fully completed and signed document to: 1202621655@cug.edu.cn.
 4.  After review and approval, you will receive download links via email, including two options: **Baidu Netdisk** and **Google Drive**.
 
 <!--
