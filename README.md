@@ -173,4 +173,3 @@ Please contact us for any questions about MAFW.
 <tr><td width="20%">Yuanyuan Liu</td><td width="65%">Professor, China University of Geosciences</td><td width="15%"><a href="mailto:liuyy@cug.edu.cn">liuyy@cug.edu.cn</a></td></tr>
 </table>
 For dataset application submission and related inquiries, please refer to the [Published Datasets section](https://cvlab-liuyuanyuan.github.io/#tbDatasets) on our team's homepage for the current responsible contact.
-
