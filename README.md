@@ -58,7 +58,7 @@ This database is publicly available and free for **professors and research scien
 Permission to use (but not reproduce or distribute) the MAFW database is granted only if the following steps are properly followed:
 1.  Download the [MAFW-academics -final.pdf](/academics/mafw-academics-final.pdf) document, which serves as the End-User License Agreement (EULA).
 2.  Carefully review the terms and conditions to confirm acceptance.  The required information at the end of the document must be completed and signed—**for student applicants, this signature must be from a professor at their affiliated university** to validate the request.
-3.  Send the fully completed and signed document to: 1202621655@cug.edu.cn.
+3.  Send the fully completed and signed document to the current application contact listed in the [Published Datasets section](https://cvlab-liuyuanyuan.github.io/#tbDatasets) of the CVLab homepage.
 4.  After review and approval, you will receive download links via email, including two options: **Baidu Netdisk** and **Google Drive**.
 
 <!--
@@ -171,11 +171,5 @@ The source code of our proposed T-ESFL model can be downloaded in [https://githu
 Please contact us for any questions about MAFW.
 <table id="tfhover" class="tftable" border="1">
 <tr><td width="20%">Yuanyuan Liu</td><td width="65%">Professor, China University of Geosciences</td><td width="15%"><a href="mailto:liuyy@cug.edu.cn">liuyy@cug.edu.cn</a></td></tr>
-<tr><td>Ruijie Gong</td><td>Master, China University of Geosciences</td><td><a href="mailto:1202621655@cug.edu.cn">1202621655@cug.edu.cn</a></td></tr>
-<!-- <tr><td>Shuyang Liu</td><td>Master, China University of Geosciences</td><td><a href="mailto:20171003670@cug.edu.cn">20171003670@cug.edu.cn</a></td></tr> -->
-<!-- <tr><td>Ying Qian</td><td>Master, China University of Geosciences</td><td><a href="mailto:1202411179@cug.edu.cn">1202411179@cug.edu.cn</a></td></tr> -->
 </table>
-
-For more information, welcome to visit our team's homepage: [https://cvlab-liuyuanyuan.github.io/](https://cvlab-liuyuanyuan.github.io/)
-
-
+For dataset application submission and related inquiries, please refer to the [Published Datasets section](https://cvlab-liuyuanyuan.github.io/#tbDatasets) on our team's homepage for the current responsible contact: [https://cvlab-liuyuanyuan.github.io/](https://cvlab-liuyuanyuan.github.io/)
